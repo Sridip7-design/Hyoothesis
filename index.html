@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hypothesis Testing - PU Circle Style</title>
+<style>
+body {font-family: Arial; background:#111; color:#fff; margin:0; padding:0;}
+header {background:#ff4d4d; padding:20px; text-align:center; font-size:28px;}
+section {padding:20px;}
+.code {background:#222; padding:10px; border-radius:10px; overflow:auto;}
+h2 {color:#ffcc00;}
+</style>
+</head>
+<body>
+
+<header>PU Circle Love Life - Hypothesis Testing 😎</header>
+
+<section>
+<h2>🎬 Scene: PU Circle</h2>
+<p>One guy says: "Bro, she really loves me ❤️ 100% sure"</p>
+<p>Friends: "Bhai… PU circle mein true love rare hota hai 🤡"</p>
+</section>
+
+<section>
+<h2>🔥 Step 1: What is Hypothesis Testing?</h2>
+<p>It’s a method to test a claim using data, not emotions.</p>
+</section>
+
+<section>
+<h2>🎯 Step 2: Hypotheses</h2>
+<p><b>H₀:</b> Love is real (score = 100)</p>
+<p><b>H₁:</b> Love is not real</p>
+</section>
+
+<section>
+<h2>🧠 Step 3: Data</h2>
+<div class="code">
+[85, 88, 90, 87, 86, 89, 84, 83, 88, 87]
+</div>
+</section>
+
+<section>
+<h2>📉 Step 5: Formula</h2>
+<p>Z = (X̄ - μ) / (σ / √n)</p>
+</section>
+
+<section>
+<h2>🧮 Python Code</h2>
+<div class="code">
+import math
+
+data = [85, 88, 90, 87, 86, 89, 84, 83, 88, 87]
+
+mean = sum(data) / len(data)
+variance = sum((x - mean)**2 for x in data) / len(data)
+std_dev = math.sqrt(variance)
+
+mu = 100
+n = len(data)
+
+z = (mean - mu) / (std_dev / math.sqrt(n))
+
+print(mean, std_dev, z)
+</div>
+</section>
+
+<section>
+<h2>🎯 Decision Rule</h2>
+<p>If |Z| > 1.96 → Love is fake 💔</p>
+<p>If |Z| ≤ 1.96 → Love is real ❤️</p>
+</section>
+
+<section>
+<h2>😂 Final Verdict</h2>
+<p>If Z small → Real love ❤️</p>
+<p>If Z big → Timepass 💔</p>
+</section>
+
+<section>
+<h2>🚀 Practice</h2>
+<div class="code">
+[25, 28, 30, 20, 22, 27, 29, 18, 24, 26]
+</div>
+</section>
+
+</body>
+</html>
